@@ -8,26 +8,56 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/kldfood/favicon/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/kldfood/favicon/favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/kldfood/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/kldfood/favicon/android-chrome-192x192.png" />
     <link rel="manifest" href="/kldfood/favicon/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="FIRE FOOD" />
     <meta name="theme-color" content="#1a1a1a" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!--
+      Preload баннера шапки (tpl2-banner__img, srcSet 500-2600px) и первого
+      слайда карусели — оба рендерятся через JS (SPA), поэтому без явного
+      preload браузер находит их только после исполнения бандла. Баннер
+      шапки идёт в разметке ДО слайдера — на большинстве экранов это и есть
+      реальный LCP-элемент. imagesrcset/imagesizes зеркалят srcSet/sizes из
+      SiteHeader2.tsx — если там поменяется набор ширин, обновить и тут.
+      Обновлено 2026-11-27: preload первого слайда больше НЕ прописан здесь
+      жёстко — его вставляет сервер (api-php/seo.php) по текущему первому
+      слайду из админки, мобильный и десктопный отдельно (media 900px).
+    -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="image"
+      fetchpriority="high"
+      imagesrcset="/kldfood/images/shapka-500.webp 500w, /kldfood/images/shapka-900.webp 900w, /kldfood/images/shapka-1400.webp 1400w, /kldfood/images/shapka-2000.webp 2000w, /kldfood/images/shapka-2600.webp 2600w"
+      imagesizes="100vw"
+      href="/kldfood/images/shapka-900.webp"
     />
+    <!--
+      Обновлено 2026-11-27: шрифты со своего сервера (public/fonts, @font-face в src/fonts.css —
+      попадает во встроенный CSS), Google Fonts больше не используется. Предзагружаем только
+      кириллицу основного текста (Nunito) и заголовков (Russo One) — это первый экран.
+    -->
+    <link rel="preload" as="font" type="font/woff2" href="/kldfood/fonts/nunito-cyrillic.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/kldfood/fonts/russo-one-cyrillic.woff2" crossorigin />
+
     <script>
       (function () {
         if (/^#category-/.test(location.hash)) {
           history.replaceState(null, "", location.pathname + location.search);
         }
         if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        // SEO-текст (seo-page.php кладёт его в #root) — для поисковиков; глазами не виден,
+        // пока грузится React. Без JS — виден. Стиль через JS: inline <style> ломает vite build (кириллица в пути).
+        var s = document.createElement("style");
+        s.textContent =
+          ".seo-static{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;" +
+          "overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}";
+        document.head.appendChild(s);
       })();
     </script>
-    <script type="module" crossorigin src="/kldfood/assets/index-Ciuox_Oy.js"></script>
-    <link rel="stylesheet" crossorigin href="/kldfood/assets/index-Bl-Mydsp.css">
+    <script type="module" crossorigin src="/kldfood/assets/index-BLOpvLoJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/kldfood/assets/index-AL-QeAhG.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>

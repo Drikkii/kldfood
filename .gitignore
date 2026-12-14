@@ -1,9 +1,0 @@
-# Monorepo
-node_modules/
-dist/
-apps/web/dist/
-.env
-*.log
-.DS_Store
-.codegraph/
-.codegraph/

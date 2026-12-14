@@ -1,0 +1,1 @@
+import{j as a}from"./index-BLOpvLoJ.js";function i({dirty:e,saving:s,error:n,onSave:r}){return a.jsxs("div",{className:"admin-save-bar",children:[n?a.jsx("span",{className:"admin-save-bar__error",children:n}):null,a.jsx("button",{type:"button",className:"admin-save-bar__button",disabled:s||!e,onClick:r,children:s?"Сохранение…":"Сохранить изменения"})]})}export{i as A};

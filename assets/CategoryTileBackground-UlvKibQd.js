@@ -1,0 +1,1 @@
+import{ao as o,r as c,j as g}from"./index-BLOpvLoJ.js";function u({categoryId:a,imageUrl:i,className:l="category-tiles__bg"}){const r=o(a,null),t=o(a,i),[n,e]=c.useState(t);return c.useEffect(()=>{e(t)},[t]),g.jsx("img",{className:`${l} category-tiles__bg-img`,src:n,alt:"","aria-hidden":!0,onError:()=>{e(s=>s===r?s:r)}})}export{u as C};

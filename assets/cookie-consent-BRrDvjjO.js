@@ -1,0 +1,1 @@
+const e="ff_cookie_consent",n="ff-cookie-consent-change";function o(){try{const t=localStorage.getItem(e);return t==="accepted"||t==="declined"?t:null}catch{return null}}function c(t){try{localStorage.setItem(e,t)}catch{}window.dispatchEvent(new CustomEvent(n,{detail:t}))}export{o as g,c as s};

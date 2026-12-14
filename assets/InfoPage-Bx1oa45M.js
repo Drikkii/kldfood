@@ -1,0 +1,1 @@
+import{j as s,L as a}from"./index-BLOpvLoJ.js";function c({title:e,description:n}){return s.jsxs("section",{className:"info-page",children:[s.jsx("h1",{children:e}),s.jsx("p",{className:"muted",children:n}),s.jsx(a,{to:"/",className:"info-page__cta",children:"Перейти в меню"})]})}export{c as InfoPage};
