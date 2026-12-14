@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slides": [
+    {
+      "id": "slide-b772f643",
+      "title": "горячо встречай FIRE FOOD",
+      "subtitle": "ЧЁРТ ЗНАЕТ, КАК МЫ ДОЕХАЛИ, НО МЫ ЗДЕСЬ",
+      "imageDesktopUrl": "images/hero/slide-b772f643-desktop.webp",
+      "imageMobileUrl": "images/hero/slide-b772f643-mobile.webp?v=1787478763089",
+      "accent": "#ffcc00",
+      "link": "",
+      "hasPage": false,
+      "pageContent": "",
+      "sort": 4
+    },
+    {
+      "id": "slide-d086a6c2",
+      "title": "",
+      "subtitle": "",
+      "imageDesktopUrl": "images/hero/slide-d086a6c2-desktop.webp",
+      "imageMobileUrl": "images/hero/slide-d086a6c2-mobile.webp?v=1787514867167",
+      "accent": "#ffcc00",
+      "link": "",
+      "hasPage": false,
+      "pageContent": "",
+      "sort": 5
+    },
+    {
+      "id": "slide-f9c4a4c8",
+      "title": "",
+      "subtitle": "",
+      "imageDesktopUrl": "images/hero/slide-f9c4a4c8-desktop.webp",
+      "imageMobileUrl": "images/hero/slide-f9c4a4c8-mobile.webp",
+      "accent": "#ffcc00",
+      "link": "",
+      "hasPage": false,
+      "pageContent": "",
+      "sort": 7
+    }
+  ]
+}

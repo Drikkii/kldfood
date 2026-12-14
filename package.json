@@ -1,0 +1,33 @@
+{
+  "name": "kldfood",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Food ordering site: React + Vite, Node/PHP API, iiko integration",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @kldfood/api & npm run dev -w @kldfood/web",
+    "dev:api": "npm run dev -w @kldfood/api",
+    "dev:web": "npm run dev -w @kldfood/web",
+    "dev:web:gh-pages": "cross-env VITE_BASE_PATH=/kldfood/ npm run dev -w @kldfood/web",
+    "build": "npm run build:beget",
+    "build:beget": "npm run build -w @kldfood/web && node scripts/inline-css.mjs",
+    "build:gh-pages": "cross-env VITE_BASE_PATH=/kldfood/ npm run build -w @kldfood/web",
+    "deploy:gh-pages": "npm run build:gh-pages && gh-pages -d dist -t --nojekyll",
+    "preview:gh-pages": "npm run build:gh-pages && npm run preview -w @kldfood/web",
+    "start": "npm run start -w @kldfood/api"
+  },
+  "devDependencies": {
+    "basic-ftp": "^5.0.5",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "esbuild": "^0.28.2",
+    "gh-pages": "^6.3.0",
+    "ssh2": "^1.17.0",
+    "to-ico": "^1.1.5"
+  }
+}

@@ -1,0 +1,76 @@
+<IfModule mod_rewrite.c>
+
+  RewriteEngine On
+
+  RewriteBase /
+
+  # Принудительный редирект на HTTPS. Проверяем и %{HTTPS} off, и
+  # X-Forwarded-Proto — сайт на Beget работает за nginx (SSL терминируется
+  # там, до Apache доходит уже как обычный http), поэтому одного %{HTTPS}
+  # недостаточно: без учёта X-Forwarded-Proto Apache решил бы, что ЛЮБОЙ
+  # запрос (включая настоящий https от клиента) пришёл по http, и ушёл бы
+  # в бесконечный редирект.
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # www → без www (один адрес сайта для поисковиков)
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+  # /index.html, набранный вручную, → / (без дубля главной)
+  RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+  RewriteRule ^index\.html$ / [L,R=301]
+
+  # Страницы сайта → seo-page.php (2026-11-26, reg.ru): свои title/description/canonical,
+  # Schema и текст страницы из живых данных; несуществующие адреса → 404.
+  # Было: всё → /index.html (любой адрес отдавал 200).
+  RewriteRule ^$ seo-page.php [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteRule . seo-page.php [L]
+
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # index.html — не кэшируем, в нём ссылки на хэшированные assets/*.js/css
+  ExpiresByType text/html "access plus 0 seconds"
+
+  # assets/* от Vite уже с хэшем в имени — при изменении файла меняется и URL,
+  # поэтому долгий кэш безопасен
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+
+  # картинки — тоже с версией через ?v= у загружаемых через админку,
+  # остальные меняются редко
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|webp|png|jpe?g|svg|ico|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # Говорим браузеру всегда ходить на этот домен только по HTTPS
+  # (даже если пользователь наберёт http:// вручную в следующий раз).
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+
+  # Защитные заголовки (SEO-аудит 2026-11-26)
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+

@@ -1,0 +1,32 @@
+# Monorepo
+node_modules/
+dist/
+apps/web/dist/
+.env
+*.log
+.DS_Store
+.codegraph/
+.codegraph/
+
+# Секреты и локальные окружения
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Учётки админки (хэши паролей) — создаются на сервере через apps/api/scripts/seed-master-admin.mjs
+apps/api/data/admin-users.json
+
+# Локальные настройки AI-инструментов (пути машины разработчика)
+.cursor/mcp.json
+.claude/
+.agents/
+
+# Архивы
+*.rar
+*.zip
+
+# синхронизация цен с iiko (2026-12-14): журнал и бэкапы меню — серверные данные
+apps/api/data/price-sync-log.json
+apps/api/data/_backup-menu/

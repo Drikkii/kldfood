@@ -1,0 +1,857 @@
+/*
+ * Стили только для второго шаблона (маршрут /home2).
+ * Компоненты второго шаблона используют те же классы, что и основной сайт
+ * (для базового вида «из коробки»), но правки для home2 добавляются
+ * СЮДА, всегда под селектором .tpl2-root — так они физически не могут
+ * повлиять на основной шаблон, у которого этого класса нет.
+ *
+ * Пример:
+ * .tpl2-root .category-tiles__item {
+ *   border-radius: 50%;
+ * }
+ */
+
+/* ——— Строка навигации под баннером — ниже на 30% ——— */
+/* --ff-header-h — floor-высота .site-header__inner (index.css) и её же
+   используют другие расчёты (sticky-отступы рельса корзины, категорий,
+   якоря скролла) — переопределяем саму переменную, а не паддинги, чтобы
+   все эти расчёты остались согласованными с новой высотой шапки. */
+.tpl2-root {
+  --ff-header-h: 45px;
+}
+
+/* ——— Корзина оформлена под фото-блокнот с ручкой (одна картинка) ——— */
+/* newbloknot.webp (1040×1512) — ручка уже нарисована на месте, отдельный
+   элемент не нужен. У картинки прозрачно всё, кроме рамки (спираль +
+   чёрно-золотой бортик + силуэт ручки) — "страница" внутри тоже
+   прозрачна. aspect-ratio = родная пропорция картинки, показывается
+   целиком, без нарезки — никаких искажений на границах.
+   Фон — ВСЕГДА (и пустая корзина, и заполненная), класс .tpl2-cart-notebook
+   от состояния не зависит (см. StickyCart2.tsx). */
+.tpl2-root .sticky-cart.tpl2-cart-notebook {
+  position: relative;
+  aspect-ratio: 1040 / 1512;
+  height: auto;
+  max-height: none;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 0;
+  /* Базовый .sticky-cart (index.css) задаёт сплошной background: var(--ff-surface) —
+     без явного transparent он был виден тёмным прямоугольником в прозрачных
+     уголках картинки, за скруглённым силуэтом блокнота. */
+  background-color: transparent;
+  background-image: var(--tpl2-newbloknot-url);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  box-shadow: none;
+  overflow: visible;
+  /* Блокнот теперь бывает очень разной ширины: узкая колонка на ПК
+     (300–380px), почти весь экран в полноэкранном мобильном виде
+     (когда позиция одна), очень узкий в горизонтальной ориентации
+     телефона (высота экрана маленькая → ширина блокнота падает ниже
+     300px). Фиксированные rem-размеры шрифта в этом диапазоне либо
+     переполняли строку на узких вариантах, либо выглядели мелко на
+     широких. container-type переключает шрифты ниже на cqw — они
+     считаются от РЕАЛЬНОЙ ширины блокнота, а не от viewport, поэтому
+     текст всегда пропорционален и не вылезает за рамки картинки. */
+  container-type: inline-size;
+  container-name: tpl2-notebook;
+}
+
+/* Пустая корзина: та же картинка блокнота фоном, а не отдельная
+   иллюстрация. Отступы — те же самые, что у заполненной (иначе текст
+   залезает на рамку/спираль/ручку — заходит за пределы блокнота). */
+.tpl2-root .sticky-cart.tpl2-cart-notebook {
+  padding: 24% 13% 11% 9%;
+  display: flex;
+  flex-direction: column;
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook.sticky-cart:has(.sticky-cart__empty) {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+/* Внутри отступов — карточка с картинкой fon33.webp (еда на светлых
+   полосках), а не чёрная страница блокнота "напролёт". Занимает всю
+   доступную высоту (flex:1). Заголовок "Корзина" скрыт (см. ниже),
+   поэтому вместо базового justify-content: space-between (заголовок
+   сверху/текст снизу) центрируем оставшийся текст по всей карточке. */
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__empty {
+  flex: 1;
+  min-height: 0;
+  background-color: #454545;
+  border-radius: 10px;
+}
+
+/* Серая карточка поднимается выше (ближе к спирали) — уменьшаем общий
+   верхний отступ у блокнота только для пустого состояния. */
+.tpl2-root .sticky-cart.tpl2-cart-notebook:has(.sticky-cart__empty) {
+  padding-top: 15%;
+}
+
+/* Заголовок "Корзина" скрыт — оставшийся текст центрируем по всей
+   карточке (было justify-content: space-between под заголовок+текст). */
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__empty-copy {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+/* Картинка fon33.webp светлая — усиливаем затемняющий градиент (был
+   0.12→0.42, стало заметно темнее) и меняем текст на чёрный, иначе
+   белый (рассчитанный на тёмное фото) на таком фоне не читается. */
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__empty-overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__empty-heading {
+  display: none;
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__empty-title {
+  color: var(--ff-yellow);
+  font-size: clamp(1rem, 6.6cqw, 1.6rem);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__empty-sub {
+  color: var(--ff-yellow);
+  opacity: 0.85;
+  font-size: clamp(0.8rem, 5cqw, 1.2rem);
+}
+
+/* Отдельный тёмный слой-подложка не нужен — страница на newbloknot.webp
+   уже сама непрозрачно-чёрная (проверено по пикселям, alpha=255), в
+   отличие от прошлой картинки. Лишний ::before с своим фоном только
+   вылезал неточно подогнанным чёрным прямоугольником по краям. */
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__filled {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__scroll {
+  flex: none;
+  min-height: 0;
+  /* В процентах, а не в px — блокнот меняет размер от 300px до 460px
+     шириной (аспект зафиксирован), фиксированный px-лимит был бы то
+     слишком мал для маленького блокнота, то оставлял пустое место
+     в большом. Процент — от высоты .sticky-cart__filled (родитель,
+     flex:1 внутри блокнота с зафиксированной aspect-ratio высотой). */
+  max-height: 58%;
+  overflow-y: auto;
+  /* контенту раньше было тесно (см. ниже — контейнер расширен) — если
+     где-то всё же не помещается по ширине, лучше обрезать, чем городить
+     вторую (горизонтальную) полосу прокрутки поверх вертикальной */
+  overflow-x: hidden;
+  padding: 0 0.3rem 0 0;
+  scrollbar-color: #000000 transparent;
+  scrollbar-width: thin;
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__scroll::-webkit-scrollbar-thumb {
+  background: #000000;
+  border-radius: 3px;
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Жёлтые разделители между позициями вместо тонкой белой линии */
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__line {
+  border-bottom: 1px solid rgba(255, 204, 0, 0.5);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__line:last-child {
+  border-bottom: none;
+}
+
+/* «Корзина» / «Очистить» вынесены из .sticky-cart__scroll в разметке
+   (CartPanelContent2.tsx) — отдельный блок над скроллом, закреплён,
+   не уезжает и не сжимается при появлении прокрутки. */
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__head {
+  flex-shrink: 0;
+  margin-bottom: 0.5rem;
+  padding-left: 2px;
+}
+
+/* Размеры шрифта — от ширины самого блокнота (container query units), а
+   не фиксированные rem. Диапазон ширины блокнота теперь очень разный:
+   узкая колонка на ПК (300–380px), почти весь экран в полноэкранном
+   мобильном виде (одна позиция в корзине), совсем узкий в горизонтальной
+   ориентации телефона. Фиксированный rem либо вылезал за рамку на узких
+   вариантах, либо был мелким на широких — cqw держит текст пропорционально
+   реальной ширине картинки в любом случае. Диапазоны клампов подобраны
+   так, чтобы на "обычной" ширине (~340px) размер совпадал с прежним. */
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__heading {
+  font-size: clamp(0.95rem, 5.3cqw, 1.25rem);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__clear {
+  font-size: clamp(0.7rem, 3.5cqw, 0.8125rem);
+}
+
+.tpl2-root .sticky-cart__location,
+.tpl2-root .sticky-cart__location--probe {
+  font-size: clamp(0.7rem, 3.5cqw, 0.8125rem);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__lines {
+  font-size: clamp(0.8rem, 4.1cqw, 0.9375rem);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__line-variant,
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__line-extras,
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__line-price {
+  font-size: clamp(0.7rem, 3.5cqw, 0.8125rem);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__thumb {
+  width: clamp(28px, 11.8cqw, 44px);
+  height: clamp(28px, 11.8cqw, 44px);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__total {
+  font-size: clamp(0.85rem, 4.4cqw, 1.0625rem);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__cta {
+  font-size: clamp(0.8rem, 4.1cqw, 0.9375rem);
+}
+
+/* Адрес вынесен из .sticky-cart__scroll в разметке (CartPanelContent2.tsx) —
+   закреплён под шапкой «Корзина»/«Очистить», не уезжает со скроллом. */
+.tpl2-root .sticky-cart__location {
+  /* Перебивает display:flex;flex-direction:column из базового мобильного
+     CSS (index.css) — там оно нужно, чтобы адрес шёл отдельной строкой,
+     а в home2 адрес всегда в одну строку. */
+  display: block;
+  flex-shrink: 0;
+  margin-bottom: 0.5rem;
+  padding-left: 2px;
+  /* Одна строка — если "FIRE FOOD · адрес" не помещается, JS в
+     CartPanelContent2.tsx убирает "FIRE FOOD" и оставляет только адрес. */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Скрытый двойник для замера естественной ширины полного текста
+   ("FIRE FOOD · адрес") — вне потока, ничем не ограничен по ширине,
+   поэтому scrollWidth = сколько места реально нужно строке целиком. */
+.tpl2-root .sticky-cart__location--probe {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+  width: auto;
+  max-width: none;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+/* В базовом CSS адрес скрыт (display:none) и показывается только на
+   мобилке — блокнот десктопный, поэтому включаем его явно здесь.
+   display: inline (не block) — чтобы шёл в той же строке, что и FIRE FOOD. */
+.tpl2-root .sticky-cart__location-address {
+  display: inline;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__foot {
+  flex-shrink: 0;
+  /* Прибито к низу карточки вне зависимости от числа позиций —
+     .sticky-cart__filled уже flex:1 (занимает всю высоту блокнота),
+     margin-top: auto забирает всё свободное место сверху. */
+  margin-top: auto;
+  padding: 0.5rem 0 6px;
+  background: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__total {
+  padding-left: 2px;
+}
+
+/* Уже 1350px — компактнее: меньше отступ под суммой заказа и меньше
+   верх/низ у кнопки (на -20% от базовых значений). */
+@media (max-width: 1349px) {
+  .tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__total {
+    margin-bottom: 0.34rem;
+  }
+
+  .tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__cta {
+    padding-top: 0.52rem;
+    padding-bottom: 0.52rem;
+  }
+}
+
+/* Кнопка «Оформить заказ» — вернули обычный вид (скруглённые края,
+   базовый паддинг из index.css), без растяжения до краёв блокнота. */
+
+/* На ≥1600px базовый CSS увеличивает паддинг/шрифт кнопки (под широкие
+   карточки), но наш блокнот с 1024px и выше ограничен максимум 380px —
+   увеличенная кнопка туда не помещалась и вылезала за рамку. Держим
+   компактный размер во всём диапазоне ширин блокнота. */
+@media (min-width: 1600px) {
+  .tpl2-root .sticky-cart.tpl2-cart-notebook .sticky-cart__cta {
+    padding: 0.65rem 1rem;
+    font-size: 0.8125rem;
+  }
+}
+
+/* ——— Мобильная корзина — тот же блокнот, что на ПК (CartDrawer2.tsx) ——— */
+/* Панель выезжает справа, как обычная выезжающая корзина, во всю ширину
+   экрана — картинка блокнота идёт от края до края, а высота следует за
+   родной пропорцией (1040/1512) и просто становится больше вместе с
+   шириной. Если получившаяся высота больше экрана — корень корзины
+   скроллится (см. .cart-drawer-root--notebook), задник при этом
+   position:fixed и остаётся на месте. */
+.tpl2-root .cart-drawer-root--notebook {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tpl2-root .cart-drawer-root--notebook .cart-drawer-backdrop {
+  position: fixed;
+}
+
+.tpl2-root .cart-drawer-panel--notebook {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  display: flex;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border-left: none;
+  animation: cart-drawer-slide 0.22s ease-out;
+}
+
+.tpl2-root .cart-drawer-panel--notebook .sticky-cart.tpl2-cart-notebook {
+  width: 100%;
+  height: auto;
+  align-self: flex-start;
+}
+
+/* На ПК-рельсе max-height:58% у списка товаров нужен, чтобы не раздувать
+   узкую колонку — но в мобильной корзине (блокнот на всю ширину экрана,
+   абсолютная высота намного больше) тот же лимит оставлял пустой зазор
+   над "Сумма заказа": .sticky-cart__filled — flex:1, а список внутри не
+   дорастал до низа. Тут список сам растёт (flex:1) и забирает всё
+   свободное место — вместо пустого отступа увеличивается область с
+   позициями корзины, отступы сверху/у футера не трогаем. */
+.tpl2-root .cart-drawer-panel--notebook .sticky-cart.tpl2-cart-notebook .sticky-cart__scroll {
+  flex: 1;
+  max-height: none;
+}
+
+/* Убираем отступ сверху перед "Сумма заказа" в мобильной корзине
+   (десктопный рельс не трогаем — там свои пропорции). */
+.tpl2-root .cart-drawer-panel--notebook .sticky-cart.tpl2-cart-notebook .sticky-cart__foot {
+  padding-top: 0;
+}
+
+/* Отступ сверху у блокнота (перед "Корзина") и снизу под "Оформить
+   заказ" в мобильной версии (весь диапазон 0–1023px, включая 551–1023,
+   где нет обрезки полей картинки, только эти два отступа) — уменьшены
+   на 40% от базовых (20%→12%, 11%→6.6%). */
+.tpl2-root .cart-drawer-panel--notebook .sticky-cart.tpl2-cart-notebook {
+  padding-top: 12%;
+  padding-bottom: 6.6%;
+}
+
+/* Когда в корзине остаётся ровно одна позиция — блокнот растягивается
+   на весь экран (и по ширине, и по высоте), а не только по высоте с
+   шириной по пропорции картинки. Пропорция при этом жертвуется —
+   background-size: 100% 100% (базовое правило) сам растянет картинку
+   под новый размер бокса. */
+.tpl2-root .cart-drawer-panel--notebook-full {
+  height: 100%;
+}
+
+.tpl2-root .cart-drawer-panel--notebook-full .sticky-cart.tpl2-cart-notebook {
+  height: 100%;
+}
+
+/* От 0 до 550px экрана блокнот всегда во весь экран (и ширина, и высота,
+   от края до края) — как в режиме "одна позиция", но независимо от
+   числа позиций. Задник вместо полупрозрачного затемнения — сплошной
+   чёрный (блокнот и так занимает весь экран, просвечивать нечему, но
+   пока идёт анимация выезда — виден чистый чёрный, а не серый). */
+@media (max-width: 550px) {
+  .tpl2-root .cart-drawer-panel--notebook {
+    height: 100%;
+  }
+
+  .tpl2-root .cart-drawer-panel--notebook .sticky-cart.tpl2-cart-notebook {
+    height: 100%;
+    /* У картинки newbloknot.webp есть прозрачные поля вокруг рамки со
+       всех сторон (слева ~6%, справа ~2%, сверху ~4.6%, снизу ~4.8% от
+       размера) — при background-size:100% 100% жёлтый край блокнота не
+       доходит до экрана. Растягиваем фон чуть больше 100% по обеим осям
+       и сдвигаем, чтобы поля обрезались краями бокса, а рамка шла
+       впритык ко всем четырём краям экрана. */
+    background-size: 108.8% 110.45%;
+    background-position: 73.8% 49%;
+  }
+
+  .tpl2-root .cart-drawer-root--notebook .cart-drawer-backdrop {
+    background: #000000;
+  }
+}
+
+.tpl2-root .cart-drawer-panel__close--notebook {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: rgba(20, 20, 20, 0.85);
+  color: #ffffff;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+/* Контейнеру корзины было тесно — рамка блокнота (~60px с обеих сторон)
+   съедала слишком много места у содержимого (перенос текста, сжатые
+   кнопки, лишняя горизонтальная прокрутка). Расширяем КОЛОНКУ, а не
+   сужаем саму картинку/рамку.
+   ВАЖНО: раньше здесь было два разных правила на разных брейкпоинтах
+   (clamp(300px,27vw,380px) до 1600px, потом min(460px,27vw) после) —
+   на границе 1600px они давали РАЗНЫЕ значения (380px и 432px), колонка
+   резко "прыгала" на 52px при пересечении этой ширины окна. Теперь одна
+   формула на весь диапазон (1024px и выше, до этой ширины блокнот
+   вообще скрыт — см. базовый CSS) — плавно и без разрывов. */
+@media (min-width: 1024px) {
+  .tpl2-root .home-catalog {
+    /* Верхний предел был 460px — на широких экранах блокнот становился
+       очень крупным, а товаров в корзине обычно немного, из-за чего
+       пустое место над «Сумма заказа» (футер прижат книзу через
+       margin-top: auto) сильно росло. Уменьшили потолок до 380px. */
+    grid-template-columns: auto minmax(0, 1fr) clamp(300px, 24vw, 380px);
+  }
+}
+
+/* Фото товара: раньше высота была фиксированной в px (165px / 241px на широком
+   десктопе) при переменной ширине карточки — на разных брейкпоинтах менялась
+   пропорция окна, и background-size: cover обрезал/приближал фото по-разному
+   в зависимости от ширины карточки. aspect-ratio 3:2 — это официальная
+   рекомендация для фото товара (см. CATALOG_IMAGE_SPECS), окно теперь всегда
+   такой пропорции. contain вместо cover — чтобы фото помещалось целиком,
+   без обрезки краёв, даже если у конкретного фото пропорции не идеальны. */
+.tpl2-root .home-product-card__image {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background-size: contain;
+  /* В классическом шаблоне добавлен постоянный zoom (scale(1.05)), чтобы
+     скрыть край снимка под cover — тут же фон contain (показываем фото
+     целиком, без обрезки), зум тут не нужен и обрежет часть фото. */
+  transform: none;
+}
+
+@media (hover: hover) {
+  .tpl2-root .home-product-card:hover .home-product-card__image {
+    transform: scale(1.06);
+  }
+}
+
+/* Миниатюра товара в корзине — тоже cover (обрезает), меняем на contain,
+   чтобы показывалось полное фото целиком, просто маленькой версией. */
+.tpl2-root .sticky-cart__thumb {
+  background-size: contain;
+}
+
+/* Убираем видимую полосу скролла справа — только когда на странице смонтирован
+   второй шаблон (html — предок .tpl2-root, поэтому обычным потомком-селектором
+   его не достать, используем :has()). На основной шаблон не влияет.
+   ВАЖНО: scrollbar-gutter трогать нельзя — полноширинные мобильные блоки
+   (100vw + отрицательные margin) настроены с учётом зарезервированного места
+   под скроллбар; без него между ними и правым краем экрана появляется щель. */
+html:has(.tpl2-root) {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html:has(.tpl2-root)::-webkit-scrollbar {
+  display: none;
+}
+
+/* ——— Шрифт: Russo One везде во втором шаблоне ———
+   Переопределяем обе шрифтовые переменные — их используют почти все
+   правила (заголовки/цены через --ff-font-display, обычный текст через
+   --ff-font), так что перекрытие на уровне custom property покрывает
+   всё дерево. Плюс явный font-family на самом .tpl2-root — иначе текст,
+   который просто наследует шрифт от <body> (без своего явного
+   font-family: var(--ff-font)), не подхватит переопределение. */
+.tpl2-root {
+  /* Серые полосы у фото (contain оставляет пустые поля вокруг непропорциональных
+     фото) — были цвета --ff-image-placeholder (#333, тёмно-серый), заметны на
+     чёрном фоне. Перекрываем в чёрный — поля сливаются с фоном. */
+  --ff-image-placeholder: #000000;
+  /* Russo One только для заголовков/акцентов (--ff-font-display).
+     Обычный текст остаётся на Nunito (--ff-font не трогаем). */
+  --ff-font-display: "Russo One", "Bebas Neue", "Oswald", sans-serif;
+  /* Большинство letter-spacing в проекте идёт через эти две переменные —
+     переопределение здесь накрывает почти весь текст (+25% к трекингу) */
+  --ff-tracking: 0.05em;
+  --ff-tracking-wide: 0.075em;
+}
+
+/* Исключение: логотип "FIRE FOOD" в шапке бургер-меню — текст в один ряд
+   (white-space: nowrap) в узкой панели (300px). Russo One заметно шире
+   Bebas Neue и не помещается — оставляем оригинальный узкий шрифт именно тут. */
+.tpl2-root .brand-logo__text {
+  font-family: "Bebas Neue", "Oswald", sans-serif;
+}
+
+/* ——— Фон футера ——— */
+
+.tpl2-root .site-footer {
+  /* background-image ставится инлайном из SiteFooter2.tsx через BASE_URL —
+     чтобы путь оставался верным и при деплое с подпутём (GH Pages) */
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: cover;
+  border-top: none;
+}
+
+/* Затемняем фон под текстом, чтобы контент футера оставался читаемым */
+.tpl2-root .site-footer__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.tpl2-root .site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+/* ——— Большая шапка-баннер над строкой навигации ——— */
+
+.tpl2-banner {
+  position: relative;
+  display: block;
+  width: 100%;
+  background: #000;
+  line-height: 0;
+}
+
+.tpl2-banner__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Без max-width — кольца фона тянутся во всю ширину экрана на любом
+     разрешении (на сверхширких мониторах фото немного растягивается,
+     это осознанный компромисс ради бесшовного фона от края до края). */
+}
+
+/* Отступ у кнопки «Вход» справа — как у бургера слева (burger: box 34px + padding 7px) */
+.tpl2-root .site-header__login {
+  margin-right: 0.4rem;
+}
+
+/* Мобилка: бургер + Доставка/Самовывоз + Вход — в одну строку (адрес отдельно
+   строкой ниже, через .site-header__center). Переключатель теперь внутри
+   .site-header__left рядом с бургером — сжимаем его (мельче шрифт/паддинги
+   у пилюль), иначе он один шире всей строки на узких экранах. */
+@media (max-width: 900px) {
+  .tpl2-root .site-header__left {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  .tpl2-root .site-header__fulfillment {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .tpl2-root .site-header__pill {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+}
+
+/* ——— Строка навигации под баннером ——— */
+
+/* Отступ между бургером и переключателем Доставка/Самовывоз — в 2 раза больше
+   (0.5rem → 1rem). Только десктоп — на мобилке и так тесно в одну строку. */
+@media (min-width: 901px) {
+  .tpl2-root .site-header__left {
+    gap: 1rem;
+  }
+}
+
+/* Убираем жёлтую окантовку у переключателя доставки и у выбора адреса */
+.tpl2-root .site-header__fulfillment {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+/* Кастомный дропдаун адреса (LocationSelect2) — вместо нативного <select>,
+   у которого на мобилке при раскрытии ширина/позиция вне контроля CSS. */
+.tpl2-location {
+  position: relative;
+  min-width: 0;
+  /* Не растягиваем — ширина по содержимому, стоит по центру строки
+     за счёт justify-content: center у .site-header__center */
+  flex: 0 0 auto;
+}
+
+.tpl2-location__trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: auto;
+  max-width: min(320px, 42vw);
+  padding: 0.3rem 1.75rem 0.3rem 0.6rem;
+  border: none;
+  border-radius: var(--ff-radius);
+  background: transparent;
+  color: var(--ff-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+}
+
+.tpl2-location__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tpl2-location__arrow {
+  position: absolute;
+  right: 0.55rem;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin-top: -5px;
+  border-right: 2px solid var(--ff-yellow);
+  border-bottom: 2px solid var(--ff-yellow);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.tpl2-location__list {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 0.35rem);
+  z-index: 150;
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  /* Ширина по самому длинному варианту текста, а не жёстко под триггер —
+     но не уже него и не шире экрана */
+  min-width: 100%;
+  width: max-content;
+  max-width: min(90vw, 420px);
+  max-height: 60vh;
+  overflow-y: auto;
+  background: var(--ff-bg);
+  border: 2px solid var(--ff-yellow);
+  border-radius: var(--ff-radius);
+  box-shadow: var(--ff-shadow);
+}
+
+.tpl2-location__option {
+  display: block;
+  width: 100%;
+  padding: 0.55rem 0.6rem;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ff-white);
+  font-size: 0.8125rem;
+  text-align: left;
+  line-height: 1.35;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.tpl2-location__option:hover,
+.tpl2-location__option.is-active {
+  background: rgba(255, 204, 0, 0.14);
+  color: var(--ff-yellow);
+}
+
+.tpl2-location__empty {
+  margin: 0;
+  padding: 0.55rem 0.6rem;
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+@media (max-width: 900px) {
+  /* На мобилке адрес — единственный элемент в своей строке, ему уместно
+     быть на всю ширину (в отличие от десктопа, где это отдельный пункт). */
+  .tpl2-location {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .tpl2-location__trigger {
+    width: 100%;
+    max-width: none;
+  }
+
+  .tpl2-location__list {
+    width: auto;
+    max-width: none;
+  }
+}
+
+/* Жёлтая иконка трубки перед номером телефона в шапке (только десктоп —
+   на мобилке .site-header__phone--desktop скрыт базовым CSS, здесь важно
+   не переопределять display безусловно, иначе номер вылезет и на мобилке) */
+@media (min-width: 901px) {
+  .tpl2-root .site-header__phone--desktop {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+}
+
+.tpl2-root .tpl2-phone-icon {
+  display: inline-flex;
+  color: var(--ff-yellow);
+}
+
+.tpl2-root .tpl2-phone-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ——— Левое меню (категории) — круглые иконки с ховер-свечением ——— */
+
+/* Больше расстояние между круглыми иконками категорий */
+.tpl2-root .category-tiles__grid {
+  --category-nav-gap: 0.75rem;
+  gap: 0.75rem;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.tpl2-root .category-tiles__grid > li {
+  filter: none;
+  overflow: visible;
+}
+
+.tpl2-root .category-tiles__item {
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tpl2-root .category-tiles__item + .category-tiles__item {
+  border: none;
+}
+
+.tpl2-root .category-tiles__bg,
+.tpl2-root .category-tiles__bg-img {
+  border-radius: 50%;
+}
+
+/* Убираем ховер-плашку с названием/ценой и подпись под иконкой */
+.tpl2-root .category-tiles__hover,
+.tpl2-root .category-tiles__caption {
+  display: none;
+}
+
+/* Ховер-свечение только на десктопе — на мобилке его вообще нет (без него
+   не нужен и запас под свечение внутри белой полоски категорий, см. ниже). */
+@media (hover: hover) and (min-width: 1024px) {
+  /* Своё лёгкое приближение фото отключаем — вместо него зумится вся круглая иконка целиком */
+  .tpl2-root .category-tiles__item:hover .category-tiles__bg,
+  .tpl2-root .category-tiles__item:hover .category-tiles__bg-img {
+    transform: none;
+  }
+
+  .tpl2-root .category-tiles__item:hover {
+    z-index: 4;
+    transform: scale(1.12);
+    /* Свечение только снаружи круга (на прозрачном фоне) — не смешивается с цветом фото,
+       поэтому сила свечения одинаковая у всех категорий независимо от того, что на фото.
+       Радиус специально небольшой, чтобы не доходить до края контейнера рейла. */
+    box-shadow:
+      0 0 3px 0.75px rgba(255, 50, 0, 0.9),
+      0 0 7.5px 2.25px rgba(255, 90, 0, 0.6),
+      0 0 12px 3.75px rgba(255, 120, 0, 0.35);
+  }
+}
+
+
+/* Контейнер на 15px выше и ниже (padding), но иконки остаются на месте —
+   компенсируем отрицательным margin той же величины (тот же приём, что
+   у .home-catalog__rail в index.css: padding 8px + margin -8px). */
+.tpl2-root .category-tiles__scroll {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  margin-top: -15px;
+  margin-bottom: -15px;
+}
+
+/* Десктоп: рейл категорий шире с обеих сторон, чтобы свечение не упиралось в край.
+   Ширину даёт сам скролл-контейнер (padding), а не отрицательные margin —
+   иначе grid-колонка `auto` схлопывается и контейнер обрезает содержимое. */
+@media (min-width: 1024px) {
+  .tpl2-root .home-catalog {
+    column-gap: 2.5rem;
+  }
+
+  .tpl2-root .home-catalog__categories .category-tiles__scroll {
+    padding-left: 18px;
+    padding-right: 18px;
+    box-sizing: content-box;
+  }
+
+  /* max-height здесь — только фолбэк на долю секунды до первого рендера
+     эффекта. Реальное значение считает и постоянно обновляет JS
+     (HomePage2.tsx, categoriesRailRef) — calc() на глаз оказался
+     ненадёжным: слишком легко на пиксель-другой промахнуться мимо
+     padding/margin-трюков вроде свечения плиток выше, и скролл появлялся
+     даже когда всё физически помещалось. */
+  .tpl2-root .home-catalog__categories.home-catalog__rail {
+    max-height: calc(100vh - var(--ff-header-h) - 1.5rem);
+  }
+}
+
+@media (min-width: 1600px) {
+  .tpl2-root .home-catalog {
+    column-gap: clamp(1.75rem, 2.8vw, 3rem);
+  }
+}
+
+/* Мобилка: ховера тут нет (см. выше), поэтому запас под свечение не нужен —
+   полоска категорий тоньше, обычные небольшие отступы. */
+@media (max-width: 1023px) {
+  .tpl2-root .home-catalog__categories {
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+
+  .tpl2-root .home-catalog__categories .category-tiles__scroll {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}

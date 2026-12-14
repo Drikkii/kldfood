@@ -1,0 +1,3093 @@
+{
+  "version": 3,
+  "categories": [
+    {
+      "id": "cat-shawarma",
+      "name": "Шаурма",
+      "sort": 1,
+      "imageUrl": "images/categories/cat-shawarma.webp?v=1787508923390"
+    },
+    {
+      "id": "cat-doner",
+      "name": "Денер",
+      "sort": 2,
+      "imageUrl": "images/categories/cat-doner.webp?v=1787508882355"
+    },
+    {
+      "id": "cat-lavash-dogs",
+      "name": "Лаваш-доги",
+      "sort": 3,
+      "imageUrl": "images/categories/cat-lavash-dogs.webp?v=1787508981379"
+    },
+    {
+      "id": "cat-potato",
+      "name": "Закуски",
+      "sort": 4,
+      "imageUrl": "images/categories/cat-potato.webp?v=1787508996821"
+    },
+    {
+      "id": "cat-sauces",
+      "name": "Соусы",
+      "sort": 5,
+      "imageUrl": "images/categories/cat-sauces.webp?v=1787509006413"
+    },
+    {
+      "id": "cat-drinks",
+      "name": "Напитки",
+      "sort": 6,
+      "imageUrl": "images/categories/cat-drinks.webp?v=1787509092571",
+      "subcategories": [
+        {
+          "id": "sub-hot-drinks",
+          "name": "Горячие напитки",
+          "sort": 1
+        },
+        {
+          "id": "sub-cold-drinks",
+          "name": "Холодные напитки",
+          "sort": 2
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "shawarma-chicken",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма курица",
+      "description": "Курица, помидор, огурец, капуста, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-chicken.webp?v=1787491312509",
+      "priceFrom": 390,
+      "basePrice": 390,
+      "rating": 8.9,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "mini",
+              "name": "Стандарт",
+              "price": 390,
+              "weightGrams": 360,
+              "quantityUnit": "g",
+              "iconKey": "mini",
+              "isDefault": true,
+              "iikoSizeId": "adbbd0af-042d-4ccf-b10d-d9e0fbf20151"
+            },
+            {
+              "id": "standard",
+              "name": "Мега",
+              "price": 430,
+              "weightGrams": 470,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "iikoSizeId": "bdfb8acf-da7e-450f-a461-192c6abb351e"
+            },
+            {
+              "id": "mega",
+              "name": "Кинг сайз",
+              "price": 470,
+              "weightGrams": 600,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "74ba728f-1869-4477-bd35-7201fa595164"
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 0,
+      "iikoProductId": "1fe72f24-959c-4401-9af4-85d8a7b2018b"
+    },
+    {
+      "id": "shawarma-chicken-fire",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма курица Fire hit",
+      "description": "Курица, огурец, помидор, капуста, морковь по-корейски, лук, халапеньо, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-chicken.webp?v=1787491312509",
+      "priceFrom": 460,
+      "basePrice": 460,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 1,
+      "iikoProductId": "f2bf0798-dc33-45fb-876c-79d58db4004b",
+      "weightGrams": 470,
+      "quantityUnit": "g"
+    },
+    {
+      "id": "shawarma-mix",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма микс",
+      "description": "Курица и говядина, помидор, огурец, капуста, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-mix.webp?v=1787491857306",
+      "priceFrom": 420,
+      "basePrice": 420,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "mini",
+              "name": "Стандарт",
+              "price": 420,
+              "weightGrams": 360,
+              "quantityUnit": "g",
+              "iconKey": "mini",
+              "isDefault": true,
+              "iikoSizeId": "adbbd0af-042d-4ccf-b10d-d9e0fbf20151"
+            },
+            {
+              "id": "standard",
+              "name": "Мега",
+              "price": 460,
+              "weightGrams": 470,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "iikoSizeId": "bdfb8acf-da7e-450f-a461-192c6abb351e"
+            },
+            {
+              "id": "mega",
+              "name": "Кинг сайз",
+              "price": 500,
+              "weightGrams": 600,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "74ba728f-1869-4477-bd35-7201fa595164"
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 2,
+      "iikoProductId": "73678830-f161-4dc8-8714-53a458386e16"
+    },
+    {
+      "id": "shawarma-mix-fire",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма микс Fire hit",
+      "description": "Курица и говядина, огурец, помидор, капуста, морковь по-корейски, лук, халапеньо, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-mix.webp?v=1787491857306",
+      "priceFrom": 490,
+      "basePrice": 490,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 3,
+      "iikoProductId": "39716994-60f8-43f4-b01f-521512f01d22",
+      "weightGrams": 470,
+      "quantityUnit": "g"
+    },
+    {
+      "id": "shawarma-beef",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма говядина",
+      "description": "Говядина, помидор, огурец, капуста, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-beef.webp?v=1787491633122",
+      "priceFrom": 450,
+      "basePrice": 450,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "mini",
+              "name": "Стандарт",
+              "price": 450,
+              "weightGrams": 360,
+              "quantityUnit": "g",
+              "iconKey": "mini",
+              "isDefault": true,
+              "iikoSizeId": "adbbd0af-042d-4ccf-b10d-d9e0fbf20151"
+            },
+            {
+              "id": "standard",
+              "name": "Мега",
+              "price": 490,
+              "weightGrams": 470,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "iikoSizeId": "bdfb8acf-da7e-450f-a461-192c6abb351e"
+            },
+            {
+              "id": "mega",
+              "name": "Кинг сайз",
+              "price": 530,
+              "weightGrams": 600,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "74ba728f-1869-4477-bd35-7201fa595164"
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 4,
+      "iikoProductId": "83447511-44aa-4076-a3eb-a35b07592925"
+    },
+    {
+      "id": "shawarma-beef-fire",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма говядина Fire hit",
+      "description": "Говядина, огурец, помидор, капуста, морковь по-корейски, лук, халапеньо, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-beef.webp?v=1787491633122",
+      "priceFrom": 520,
+      "basePrice": 520,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 5,
+      "iikoProductId": "7aa0313f-57ae-4339-a58f-0e4c8ee28ce0",
+      "weightGrams": 470,
+      "quantityUnit": "g"
+    },
+    {
+      "id": "shawarma-cheese-chicken",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма сырная курица",
+      "description": "Курица, сыр, помидор, огурец, картошка фри, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-chicken.webp?v=1787491312509",
+      "priceFrom": 480,
+      "basePrice": 480,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 6,
+      "iikoProductId": "a8c45f4a-a9e3-4a56-a7a6-6c5e28f9653e",
+      "weightGrams": 510,
+      "quantityUnit": "g"
+    },
+    {
+      "id": "shawarma-cheese-mix",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма сырная микс",
+      "description": "Курица и говядина, сыр, помидор, огурец, картошка фри, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-mix.webp?v=1787491857306",
+      "priceFrom": 510,
+      "basePrice": 510,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 7,
+      "iikoProductId": "80afb7a3-ed43-4d0d-9f6a-ef94311c0e81",
+      "weightGrams": 510,
+      "quantityUnit": "g"
+    },
+    {
+      "id": "shawarma-cheese-beef",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма сырная говядина",
+      "description": "Говядина, сыр, помидор, огурец, картошка фри, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-beef.webp?v=1787491633122",
+      "priceFrom": 540,
+      "basePrice": 540,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 8,
+      "iikoProductId": "eb55430e-e473-4b63-b897-4a9705e17b77",
+      "weightGrams": 510,
+      "quantityUnit": "g"
+    },
+    {
+      "id": "shawarma-mince",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма с фаршем",
+      "description": "Фарш из мраморной говядины, помидор, огурец, капуста, лук, картошка фри, морковь по-корейски, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-beef.webp?v=1787491633122",
+      "priceFrom": 550,
+      "basePrice": 550,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 540,
+      "quantityUnit": "g",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 9,
+      "iikoProductId": "c6874b73-44ca-4e95-9940-9ef0445d1491"
+    },
+    {
+      "id": "shawarma-vegan",
+      "categoryId": "cat-shawarma",
+      "name": "Шаурма веган",
+      "description": "Картошка фри, помидор, огурец, капуста, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/shawarma-vegan.webp?v=1787492023508",
+      "priceFrom": 330,
+      "basePrice": 330,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 470,
+      "quantityUnit": "g",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "1404ab2d-de90-45bb-8219-8488fffe9aad"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e740aa3c-034f-4861-b988-fd65db76591f"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "021cb36c-b4cb-4334-900b-3fe33775ade6"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2c37071-e148-4678-96d2-005bfa66efc0"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "e2938a67-bbc3-4259-b192-d05c97554934"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "c2996ca7-5053-4127-a1b5-18d9d8d45e99"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "40c684c6-a0b5-4562-b1a6-7aa20a79f54b"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "ec251bf0-f2f3-4078-adf8-3bb71999efb8"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-sh-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-sh-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 10,
+      "iikoProductId": "a6a69c2b-0cb1-4185-a775-8fc3a175f765"
+    },
+    {
+      "id": "doner-chicken",
+      "categoryId": "cat-doner",
+      "name": "Денер курица",
+      "description": "Курица, помидор, огурец, капуста, лук, соусы, булка, чили-перец (на выбор).",
+      "imageUrl": "images/products/doner-chicken.webp?v=1787492753603",
+      "priceFrom": 390,
+      "basePrice": 390,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "standard",
+              "name": "Стандарт",
+              "price": 390,
+              "weightGrams": 350,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "isDefault": true,
+              "iikoSizeId": "f7bb8e94-25e8-4141-9506-8070518d31e0"
+            },
+            {
+              "id": "mega",
+              "name": "Мега",
+              "price": 450,
+              "weightGrams": 570,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "7e75e6f9-fe4e-4fc6-b8c8-7274e073da96"
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "4bec5318-894e-41dc-92ac-9b55afe90a7f"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "861e9763-14f9-41ce-ae3d-c1c6b2864b66"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "26cbe155-bcd7-4d35-9513-35586673cdfd"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "9e6c6723-7e31-4cf5-a72c-2849143b0488"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "637c533a-b8d2-4127-834a-b2f09179e04c"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "433728aa-b32b-4fde-8350-ec981857bbdf"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "a5e07a4e-83d3-4ba6-b082-d35f725614f7"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "924241f6-f3a4-41f9-a4f0-2c518ca35626"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-dn-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 0,
+      "iikoProductId": "c8c4639a-fd20-4a21-ad15-f509ab640733"
+    },
+    {
+      "id": "doner-mix",
+      "categoryId": "cat-doner",
+      "name": "Денер микс",
+      "description": "Курица и говядина, помидор, огурец, капуста, лук, соусы, булка, чили-перец (на выбор).",
+      "imageUrl": "images/products/doner-mix.webp?v=1787492911023",
+      "priceFrom": 420,
+      "basePrice": 420,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "standard",
+              "name": "Стандарт",
+              "price": 420,
+              "weightGrams": 350,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "isDefault": true,
+              "iikoSizeId": "f7bb8e94-25e8-4141-9506-8070518d31e0"
+            },
+            {
+              "id": "mega",
+              "name": "Мега",
+              "price": 480,
+              "weightGrams": 570,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "7e75e6f9-fe4e-4fc6-b8c8-7274e073da96"
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "4bec5318-894e-41dc-92ac-9b55afe90a7f"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "861e9763-14f9-41ce-ae3d-c1c6b2864b66"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "26cbe155-bcd7-4d35-9513-35586673cdfd"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "9e6c6723-7e31-4cf5-a72c-2849143b0488"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "637c533a-b8d2-4127-834a-b2f09179e04c"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "433728aa-b32b-4fde-8350-ec981857bbdf"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "a5e07a4e-83d3-4ba6-b082-d35f725614f7"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "924241f6-f3a4-41f9-a4f0-2c518ca35626"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-dn-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 1,
+      "iikoProductId": "5d76edcc-cf8c-452a-8aa2-4a384a007ced"
+    },
+    {
+      "id": "doner-beef",
+      "categoryId": "cat-doner",
+      "name": "Денер говядина",
+      "description": "Говядина, помидор, огурец, капуста, лук, соусы, булка, чили-перец (на выбор).",
+      "imageUrl": "images/products/doner-beef.webp?v=1787493044100",
+      "priceFrom": 450,
+      "basePrice": 450,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "standard",
+              "name": "Стандарт",
+              "price": 450,
+              "weightGrams": 350,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "isDefault": true,
+              "iikoSizeId": "f7bb8e94-25e8-4141-9506-8070518d31e0"
+            },
+            {
+              "id": "mega",
+              "name": "Мега",
+              "price": 510,
+              "weightGrams": 570,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "7e75e6f9-fe4e-4fc6-b8c8-7274e073da96"
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "hidden": false,
+              "iikoProductId": "4bec5318-894e-41dc-92ac-9b55afe90a7f"
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "861e9763-14f9-41ce-ae3d-c1c6b2864b66"
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "26cbe155-bcd7-4d35-9513-35586673cdfd"
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "9e6c6723-7e31-4cf5-a72c-2849143b0488"
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "637c533a-b8d2-4127-834a-b2f09179e04c"
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Халапеньо",
+              "price": 35,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "433728aa-b32b-4fde-8350-ec981857bbdf"
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 15,
+              "weightGrams": 35,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "description": "",
+              "quantityUnit": "g",
+              "iikoProductId": "a5e07a4e-83d3-4ba6-b082-d35f725614f7"
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3,
+              "hidden": true
+            }
+          ],
+          "iikoGroupId": "924241f6-f3a4-41f9-a4f0-2c518ca35626"
+        }
+      ],
+      "removableIngredients": [
+        {
+          "id": "rem-dn-1",
+          "name": "Лук",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-2",
+          "name": "Чили-перец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-3",
+          "name": "Помидор",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-4",
+          "name": "Огурец",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        },
+        {
+          "id": "rem-dn-5",
+          "name": "Капуста",
+          "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232"
+        }
+      ],
+      "sort": 2,
+      "iikoProductId": "e224562a-0947-457c-9270-2c849207d890"
+    },
+    {
+      "id": "doner-plate",
+      "categoryId": "cat-doner",
+      "name": "Денер на тарелке",
+      "description": "Мясо, картошка фри, помидор, капуста, морковь, хлеб mini, лук, соусы.",
+      "imageUrl": "images/products/doner-chicken.webp?v=1787492753603",
+      "priceFrom": 540,
+      "basePrice": 540,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 570,
+      "quantityUnit": "g",
+      "sort": 3,
+      "hidden": false,
+      "iikoProductId": "39b1a4f1-b9f0-4fc0-bf09-27e7dc7fae3c"
+    },
+    {
+      "id": "lavashdog-sausage",
+      "categoryId": "cat-lavash-dogs",
+      "name": "Сосиска в лаваше",
+      "description": "Сосиска, помидор, огурец, капуста, морковь по-корейски, лук, соусы, лаваш, чили-перец.",
+      "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+      "priceFrom": 390,
+      "basePrice": 390,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "standard",
+              "name": "1 сосиска",
+              "price": 390,
+              "weightGrams": 377,
+              "quantityUnit": "g",
+              "iconKey": "standard",
+              "isDefault": true,
+              "iikoSizeId": "a81f0bc1-d6d0-4aec-be5d-200063ceea94"
+            },
+            {
+              "id": "mega",
+              "name": "2 сосиски",
+              "price": 440,
+              "weightGrams": 452,
+              "quantityUnit": "g",
+              "iconKey": "mega",
+              "iikoSizeId": "347956a7-95c6-44e4-91b4-20c8eb98e878"
+            }
+          ]
+        }
+      ],
+      "sort": 0,
+      "hidden": false,
+      "iikoProductId": "e0f33c56-5be7-4f81-bcaf-3dc67f0ca646"
+    },
+    {
+      "id": "lavashdog-hotdog",
+      "categoryId": "cat-lavash-dogs",
+      "name": "Хот-дог",
+      "description": "Сосиска, сыр, айсберг салат, огурец, соусы, горчица, булка.",
+      "imageUrl": "images/products/lavashdog-hotdog.webp?v=1788463298879",
+      "priceFrom": 310,
+      "basePrice": 310,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 290,
+      "quantityUnit": "g",
+      "sort": 1,
+      "hidden": false,
+      "iikoProductId": "c69826db-a3bb-49e4-bf45-38fb1310f2e0"
+    },
+    {
+      "id": "fries-classic",
+      "categoryId": "cat-potato",
+      "name": "Картофель фри",
+      "description": "",
+      "imageUrl": "images/products/fries-classic.webp?v=1788463302617",
+      "priceFrom": 140,
+      "basePrice": 140,
+      "rating": 9.9,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "standard",
+              "name": "Стандарт",
+              "price": 140,
+              "iconKey": "standard",
+              "isDefault": true,
+              "iikoSizeId": "f7bb8e94-25e8-4141-9506-8070518d31e0"
+            },
+            {
+              "id": "mega",
+              "name": "Мега",
+              "price": 250,
+              "iconKey": "mega",
+              "iikoSizeId": "7e75e6f9-fe4e-4fc6-b8c8-7274e073da96"
+            }
+          ]
+        }
+      ],
+      "sort": 0,
+      "iikoProductId": "38fd8336-2917-4015-8a25-00b1bb5fd032"
+    },
+    {
+      "id": "snack-nuggets",
+      "categoryId": "cat-potato",
+      "name": "Наггетсы",
+      "description": "",
+      "imageUrl": "images/products/snack-nuggets.webp?v=1788463304194",
+      "priceFrom": 120,
+      "basePrice": 120,
+      "rating": 9.5,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "pcs5",
+              "name": "5 шт",
+              "price": 120,
+              "pieceCount": 5,
+              "quantityUnit": "pcs",
+              "isDefault": true,
+              "iikoSizeId": "838fc9a5-64bf-4e57-91db-32058f9d96f4"
+            },
+            {
+              "id": "pcs11",
+              "name": "11 шт",
+              "price": 250,
+              "pieceCount": 11,
+              "quantityUnit": "pcs",
+              "iikoSizeId": "7a0904a1-68ed-4da7-a3dc-75467b112f12"
+            }
+          ]
+        }
+      ],
+      "sort": 1,
+      "iikoProductId": "1125c581-cab5-4036-87d5-c472aee737c8"
+    },
+    {
+      "id": "snack-wings",
+      "categoryId": "cat-potato",
+      "name": "Острые крылья",
+      "description": "",
+      "imageUrl": "images/products/snack-nuggets.webp?v=1788463304194",
+      "priceFrom": 220,
+      "basePrice": 220,
+      "customSizeVariants": true,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "pcs3",
+              "name": "3 шт",
+              "price": 220,
+              "pieceCount": 3,
+              "quantityUnit": "pcs",
+              "isDefault": true,
+              "iikoSizeId": "1004192b-717d-4b35-97c8-8174db194311"
+            },
+            {
+              "id": "pcs5",
+              "name": "5 шт",
+              "price": 340,
+              "pieceCount": 5,
+              "quantityUnit": "pcs",
+              "iikoSizeId": "3e8f616d-30d1-43ab-a626-231317c0a8e8"
+            }
+          ]
+        }
+      ],
+      "sort": 2,
+      "iikoProductId": "f0a8bbba-c358-464e-a306-a2d502bbffbc"
+    },
+    {
+      "id": "sauce-classic",
+      "categoryId": "cat-sauces",
+      "name": "Соус классический",
+      "description": "",
+      "imageUrl": "images/products/sauce-classic.webp?v=1788463307790",
+      "priceFrom": 50,
+      "basePrice": 50,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "sort": 0,
+      "hidden": false,
+      "iikoProductId": "36672b1d-5e31-46a4-924c-03f92c6190de",
+      "iikoPriceOnModifier": true,
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "93cfd4b5-5b84-4c1f-bcb9-8abb94082e88",
+          "productId": "e8c401e7-720c-4f31-ad53-a025e3e48175",
+          "name": "соус классичсекий"
+        }
+      ]
+    },
+    {
+      "id": "sauce-cheese",
+      "categoryId": "cat-sauces",
+      "name": "Соус сырный",
+      "description": "",
+      "imageUrl": "images/products/sauce-cheese.webp?v=1788463309369",
+      "priceFrom": 50,
+      "basePrice": 50,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "sort": 1,
+      "hidden": false,
+      "iikoProductId": "36672b1d-5e31-46a4-924c-03f92c6190de",
+      "iikoPriceOnModifier": true,
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "93cfd4b5-5b84-4c1f-bcb9-8abb94082e88",
+          "productId": "cef1cf18-0ec3-4e56-8830-445c5dfd350b",
+          "name": "соус сырный"
+        }
+      ]
+    },
+    {
+      "id": "sauce-garlic",
+      "categoryId": "cat-sauces",
+      "name": "Соус чесночный",
+      "description": "",
+      "imageUrl": "images/products/sauce-garlic.webp?v=1788463311134",
+      "priceFrom": 50,
+      "basePrice": 50,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "sort": 2,
+      "hidden": false,
+      "iikoProductId": "36672b1d-5e31-46a4-924c-03f92c6190de",
+      "iikoPriceOnModifier": true,
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "93cfd4b5-5b84-4c1f-bcb9-8abb94082e88",
+          "productId": "24d9b505-0a4a-4ec8-8ee6-fae566a1d7b8",
+          "name": "соус чесночный"
+        }
+      ]
+    },
+    {
+      "id": "doner-vegan",
+      "categoryId": "cat-doner",
+      "name": "Денер веган",
+      "description": "Булка, овощи гриль, хумус, зелень.",
+      "imageUrl": "images/products/doner-vegan.webp?v=1787493345141",
+      "priceFrom": 260,
+      "weightGrams": 320,
+      "variantGroups": [
+        {
+          "id": "size",
+          "name": "Размер",
+          "kind": "size",
+          "required": true,
+          "options": [
+            {
+              "id": "mini",
+              "name": "Мини",
+              "iconKey": "mini",
+              "price": 260,
+              "weightGrams": 320,
+              "weightDelta": 0,
+              "priceDelta": 0
+            },
+            {
+              "id": "standard",
+              "name": "Стандарт",
+              "iconKey": "standard",
+              "price": 290,
+              "weightGrams": 350,
+              "weightDelta": 30,
+              "priceDelta": 30,
+              "isDefault": true
+            }
+          ]
+        }
+      ],
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Добавки",
+          "minPick": 0,
+          "maxPick": 20,
+          "modifiers": [
+            {
+              "id": "extra-chicken",
+              "name": "Курица",
+              "price": 90,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-beef",
+              "name": "Говядина",
+              "price": 110,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-cheese",
+              "name": "Сыр",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-carrot",
+              "name": "Морковь по-корейски",
+              "price": 20,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-fries",
+              "name": "Картошка",
+              "price": 40,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-jalapeno",
+              "name": "Перчик халапеньо",
+              "price": 30,
+              "weightGrams": 20,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-sauce",
+              "name": "Соус",
+              "price": 30,
+              "weightGrams": 50,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            },
+            {
+              "id": "extra-pickle",
+              "name": "Огурец маринованый",
+              "price": 15,
+              "weightGrams": 30,
+              "imageUrl": "images/products/lavashdog-sausage.webp?v=1788463297232",
+              "maxQuantity": 3
+            }
+          ]
+        }
+      ],
+      "sort": 3,
+      "basePrice": 260,
+      "hidden": true
+    },
+    {
+      "id": "drink-cola",
+      "categoryId": "cat-drinks",
+      "name": "Добрый Кола",
+      "imageUrl": "images/products/drink-cola.webp?v=1788463314845",
+      "variantGroups": [
+        {
+          "id": "volume",
+          "name": "Объём",
+          "required": true,
+          "options": [
+            {
+              "id": "0_3",
+              "name": "0,3 л",
+              "price": 70,
+              "isDefault": true
+            },
+            {
+              "id": "0_5",
+              "name": "0,5 л",
+              "price": 90
+            }
+          ]
+        }
+      ],
+      "priceFrom": 70,
+      "basePrice": 70,
+      "weightGrams": 200,
+      "quantityUnit": "ml",
+      "description": "кола вкусная",
+      "sort": 0,
+      "hidden": true,
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-juice",
+      "categoryId": "cat-drinks",
+      "name": "Сок апельсин",
+      "imageUrl": "images/products/drink-juice.webp?v=1788463316252",
+      "basePrice": 70,
+      "weightGrams": 200,
+      "quantityUnit": "ml",
+      "sort": 1,
+      "hidden": true,
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-tea",
+      "categoryId": "cat-drinks",
+      "name": "Чай",
+      "imageUrl": "images/products/drink-tea.webp?v=1788463317972",
+      "basePrice": 85,
+      "weightGrams": 200,
+      "quantityUnit": "ml",
+      "sort": 2,
+      "iikoProductId": "722dffa7-33af-4e6b-86c4-cef1784511b6",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Сахар",
+          "minPick": 0,
+          "maxPick": 6,
+          "iikoGroupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "modifiers": [
+            {
+              "id": "extra-sugar",
+              "name": "Сахар порционный",
+              "price": 0,
+              "maxQuantity": 6,
+              "description": "",
+              "iikoProductId": "965e56f1-559f-4911-b0df-661919ad9cc7"
+            }
+          ]
+        }
+      ],
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "productId": "e3da646f-3179-4f2e-bdc1-3b9106be706b",
+          "name": "без сахара"
+        }
+      ],
+      "subcategoryId": "sub-hot-drinks"
+    },
+    {
+      "id": "drink-coffee",
+      "categoryId": "cat-drinks",
+      "name": "Американо",
+      "imageUrl": "images/products/drink-coffee.webp?v=1788463319666",
+      "basePrice": 160,
+      "weightGrams": 150,
+      "quantityUnit": "ml",
+      "sort": 3,
+      "iikoProductId": "7443253d-ab2f-4a7d-a607-a14b05a39573",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Сахар",
+          "minPick": 0,
+          "maxPick": 6,
+          "iikoGroupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "modifiers": [
+            {
+              "id": "extra-sugar",
+              "name": "Сахар порционный",
+              "price": 0,
+              "maxQuantity": 6,
+              "description": "",
+              "iikoProductId": "965e56f1-559f-4911-b0df-661919ad9cc7"
+            }
+          ]
+        }
+      ],
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "productId": "e3da646f-3179-4f2e-bdc1-3b9106be706b",
+          "name": "без сахара"
+        }
+      ],
+      "subcategoryId": "sub-hot-drinks"
+    },
+    {
+      "id": "drink-lemonade",
+      "categoryId": "cat-drinks",
+      "name": "Лимонад",
+      "imageUrl": "images/products/drink-lemonade.webp?v=1788463321200",
+      "basePrice": 80,
+      "weightGrams": 200,
+      "quantityUnit": "ml",
+      "sort": 7,
+      "hidden": true,
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-cappuccino",
+      "categoryId": "cat-drinks",
+      "name": "Капучино",
+      "imageUrl": "images/products/drink-cappuccino.webp?v=1788463322849",
+      "basePrice": 240,
+      "weightGrams": 300,
+      "quantityUnit": "ml",
+      "sort": 4,
+      "iikoProductId": "266b821f-5d8b-4924-b673-fe5655fd401c",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Сахар",
+          "minPick": 0,
+          "maxPick": 6,
+          "iikoGroupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "modifiers": [
+            {
+              "id": "extra-sugar",
+              "name": "Сахар порционный",
+              "price": 0,
+              "maxQuantity": 6,
+              "description": "",
+              "iikoProductId": "965e56f1-559f-4911-b0df-661919ad9cc7"
+            }
+          ]
+        }
+      ],
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "productId": "e3da646f-3179-4f2e-bdc1-3b9106be706b",
+          "name": "без сахара"
+        }
+      ],
+      "subcategoryId": "sub-hot-drinks"
+    },
+    {
+      "id": "drink-flat-white",
+      "categoryId": "cat-drinks",
+      "imageUrl": "images/products/drink-cappuccino.webp?v=1788463322849",
+      "name": "Флэт-уайт",
+      "basePrice": 250,
+      "weightGrams": 300,
+      "sort": 5,
+      "quantityUnit": "ml",
+      "hidden": false,
+      "iikoProductId": "f2738719-afa8-4431-a3c1-4f457097e906",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Сахар",
+          "minPick": 0,
+          "maxPick": 6,
+          "iikoGroupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "modifiers": [
+            {
+              "id": "extra-sugar",
+              "name": "Сахар порционный",
+              "price": 0,
+              "maxQuantity": 6,
+              "description": "",
+              "iikoProductId": "965e56f1-559f-4911-b0df-661919ad9cc7"
+            }
+          ]
+        }
+      ],
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "productId": "e3da646f-3179-4f2e-bdc1-3b9106be706b",
+          "name": "без сахара"
+        }
+      ],
+      "subcategoryId": "sub-hot-drinks"
+    },
+    {
+      "id": "drink-latte",
+      "categoryId": "cat-drinks",
+      "imageUrl": "images/products/drink-cappuccino.webp?v=1788463322849",
+      "name": "Латте",
+      "basePrice": 250,
+      "weightGrams": 300,
+      "sort": 6,
+      "quantityUnit": "ml",
+      "hidden": false,
+      "iikoProductId": "d9aaacb6-de11-4f21-8bc8-edbb3c3fbd94",
+      "modifierGroups": [
+        {
+          "id": "extras",
+          "name": "Сахар",
+          "minPick": 0,
+          "maxPick": 6,
+          "iikoGroupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "modifiers": [
+            {
+              "id": "extra-sugar",
+              "name": "Сахар порционный",
+              "price": 0,
+              "maxQuantity": 6,
+              "description": "",
+              "iikoProductId": "965e56f1-559f-4911-b0df-661919ad9cc7"
+            }
+          ]
+        }
+      ],
+      "iikoDefaultModifiers": [
+        {
+          "groupId": "108ac329-2bbb-45e0-9a8d-0d3622516719",
+          "productId": "e3da646f-3179-4f2e-bdc1-3b9106be706b",
+          "name": "без сахара"
+        }
+      ],
+      "subcategoryId": "sub-hot-drinks"
+    },
+    {
+      "id": "drink-iiko-057aa290",
+      "categoryId": "cat-drinks",
+      "name": "Берн ориджинал",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 220,
+      "basePrice": 220,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 449,
+      "quantityUnit": "ml",
+      "sort": 8,
+      "hidden": false,
+      "iikoProductId": "057aa290-735f-4d36-a1e8-09c3af1a665b",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-f6dbdcd3",
+      "categoryId": "cat-drinks",
+      "name": "Берн сочная энергия",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 220,
+      "basePrice": 220,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 449,
+      "quantityUnit": "ml",
+      "sort": 9,
+      "hidden": false,
+      "iikoProductId": "f6dbdcd3-2e98-454e-9969-54339c124f61",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-4d5e5539",
+      "categoryId": "cat-drinks",
+      "name": "Берн яблоко-киви",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 220,
+      "basePrice": 220,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 449,
+      "quantityUnit": "ml",
+      "sort": 10,
+      "hidden": false,
+      "iikoProductId": "4d5e5539-0681-401f-9f32-fb03f8befc87",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-9d42d992",
+      "categoryId": "cat-drinks",
+      "name": "Вода Бон Аква без газа",
+      "description": "",
+      "imageUrl": "images/products/drink-juice.webp",
+      "priceFrom": 110,
+      "basePrice": 110,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 11,
+      "hidden": false,
+      "iikoProductId": "9d42d992-bc37-49d1-bd61-f79824d7a35a",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-43ef2ed8",
+      "categoryId": "cat-drinks",
+      "name": "Вода Бон Аква с газом",
+      "description": "",
+      "imageUrl": "images/products/drink-juice.webp",
+      "priceFrom": 110,
+      "basePrice": 110,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 12,
+      "hidden": false,
+      "iikoProductId": "43ef2ed8-b982-493e-b503-4883199df390",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-c987f626",
+      "categoryId": "cat-drinks",
+      "name": "Добрый Апельсин",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 150,
+      "basePrice": 150,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 330,
+      "quantityUnit": "ml",
+      "sort": 13,
+      "hidden": false,
+      "iikoProductId": "c987f626-7afc-4160-b632-000f3f50a6bd",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-c587fde6",
+      "categoryId": "cat-drinks",
+      "name": "Добрый апельсин",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 130,
+      "basePrice": 130,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 14,
+      "hidden": false,
+      "iikoProductId": "c587fde6-7592-4958-9e32-2a0c747e8fac",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-bae90f10",
+      "categoryId": "cat-drinks",
+      "name": "Добрый кола без сахара и кофеина",
+      "description": "",
+      "imageUrl": "images/products/drink-cola.webp",
+      "priceFrom": 130,
+      "basePrice": 130,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 15,
+      "hidden": false,
+      "iikoProductId": "bae90f10-67bb-42ac-91c1-dcd527493992",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-d1c5542a",
+      "categoryId": "cat-drinks",
+      "name": "Добрый кола без схара",
+      "description": "",
+      "imageUrl": "images/products/drink-cola.webp",
+      "priceFrom": 150,
+      "basePrice": 150,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 330,
+      "quantityUnit": "ml",
+      "sort": 16,
+      "hidden": false,
+      "iikoProductId": "d1c5542a-0ada-4ab9-b9fb-aba029bd5cf2",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-4985035a",
+      "categoryId": "cat-drinks",
+      "name": "Добрый кола с сахаром",
+      "description": "",
+      "imageUrl": "images/products/drink-cola.webp",
+      "priceFrom": 150,
+      "basePrice": 150,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 330,
+      "quantityUnit": "ml",
+      "sort": 17,
+      "hidden": false,
+      "iikoProductId": "4985035a-a912-49a2-9472-c452e4e2b7b7",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-b682d1cd",
+      "categoryId": "cat-drinks",
+      "name": "Добрый кола с сахаром",
+      "description": "",
+      "imageUrl": "images/products/drink-cola.webp",
+      "priceFrom": 130,
+      "basePrice": 130,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 18,
+      "hidden": false,
+      "iikoProductId": "b682d1cd-5131-48b0-99ec-6495ecfcd40d",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-14e532b2",
+      "categoryId": "cat-drinks",
+      "name": "Добрый лимон-лайм",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 130,
+      "basePrice": 130,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 19,
+      "hidden": false,
+      "iikoProductId": "14e532b2-18dc-46a3-a946-500ef488ece7",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-e5cfdb43",
+      "categoryId": "cat-drinks",
+      "name": "Сок Добрый апельсин-мандарин",
+      "description": "",
+      "imageUrl": "images/products/drink-juice.webp",
+      "priceFrom": 120,
+      "basePrice": 120,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 300,
+      "quantityUnit": "ml",
+      "sort": 20,
+      "hidden": false,
+      "iikoProductId": "e5cfdb43-5618-4ae3-901f-816ba2ce6763",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-49d36f2f",
+      "categoryId": "cat-drinks",
+      "name": "Сок Добрый яблоко",
+      "description": "",
+      "imageUrl": "images/products/drink-juice.webp",
+      "priceFrom": 120,
+      "basePrice": 120,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 300,
+      "quantityUnit": "ml",
+      "sort": 21,
+      "hidden": false,
+      "iikoProductId": "49d36f2f-9dbf-4378-a984-9fc1d5271339",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-68f3de5d",
+      "categoryId": "cat-drinks",
+      "name": "Чай холодный зеленый Рич манго",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 150,
+      "basePrice": 150,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 22,
+      "hidden": false,
+      "iikoProductId": "68f3de5d-936d-4f81-974d-d32b741ed85b",
+      "subcategoryId": "sub-cold-drinks"
+    },
+    {
+      "id": "drink-iiko-d78623b2",
+      "categoryId": "cat-drinks",
+      "name": "Чай холодный черный Рич",
+      "description": "",
+      "imageUrl": "images/products/drink-lemonade.webp",
+      "priceFrom": 150,
+      "basePrice": 150,
+      "customSizeVariants": true,
+      "variantGroups": [],
+      "weightGrams": 500,
+      "quantityUnit": "ml",
+      "sort": 23,
+      "hidden": false,
+      "iikoProductId": "d78623b2-fad8-474e-9ef4-191cab3b6a90",
+      "subcategoryId": "sub-cold-drinks"
+    }
+  ]
+}

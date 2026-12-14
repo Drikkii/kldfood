@@ -1,0 +1,2 @@
+# Запрет прямого доступа к исходникам API в public_html/_kldfood_api
+Require all denied
