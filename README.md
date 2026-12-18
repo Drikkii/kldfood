@@ -1,3 +1,5 @@
+> **English summary.** Commercial ordering site for a street-food chain (live in production): menu, cart, pickup ordering, an admin panel with roles, and an integration with the iiko POS system (menu mapping, scheduled and per-order price sync). Price changes are re-validated before checkout, so a customer cannot pay a price they did not see. Stack: TypeScript, Node.js, PHP API, SQL. Details below in Russian.
+
 # FIRE FOOD — сайт заказа еды с интеграцией iiko
 
 Коммерческий проект: сайт сети стритфуда FIRE FOOD (Калининград) — меню, корзина, оформление заказа,
