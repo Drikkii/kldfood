@@ -1,4 +1,79 @@
-> **English summary.** Commercial ordering site for a street-food chain (live in production): menu, cart, pickup ordering, an admin panel with roles, and an integration with the iiko POS system (menu mapping, scheduled and per-order price sync). Price changes are re-validated before checkout, so a customer cannot pay a price they did not see. Stack: TypeScript, Node.js, PHP API, SQL. Details below in Russian.
+# FIRE FOOD — a food ordering site with iiko integration
+
+A commercial project: the website of the FIRE FOOD street-food chain (Kaliningrad) — menu, cart, checkout,
+an admin panel, and integration with the **iiko** POS system.
+
+**Live site:** https://firefood39.ru  ·  **Demo (static build):** https://drikkii.github.io/kldfood/
+
+## Features
+
+**For customers**
+- Menu with categories and subcategories, sizes (standard / mega), add-ons with limits, "remove an ingredient".
+- In-browser cart and smart "Add to your order" recommendations (based on what is already in the cart).
+- Pickup checkout with a ready-by time.
+- If a price changed while an item was sitting in the cart, the site shows "Prices updated: 390 → 590 ₽"
+  and will not let the customer pay an amount they did not see.
+
+**For the owner (admin panel `/admin`)**
+- Menu: categories, subcategories, products, sizes, add-ons, photos (automatic WebP conversion), ordering, hiding without deleting.
+- Homepage slider, reviews, job openings, privacy policy (editor + PDF).
+- Users with roles and per-section permissions.
+- **iiko directory:** mapping dishes, sizes, add-ons and groups to POS ids, reconciliation with the iiko menu
+  "in one click" and automatic filling-in of the ids it finds.
+- **Prices from iiko:** scheduled sync (cron), before each order, and on demand; a change log
+  and a menu backup before every edit.
+
+## iiko integration (iikoCloud API v2)
+- Reading the external menu, matching site items to POS items (sizes, modifiers, required groups).
+- Building an order in iiko format: dish + size + modifiers + required "default" ones
+  (for example, "no sugar" for drinks); verified on all 57 "dish × size" combinations.
+- The price on the site is a copy of the price in the POS: discrepancies are impossible, iiko is the source of truth.
+
+## Security
+- Prices and totals are calculated **only on the server**; the client sends just the product id, size, add-ons and quantity.
+- The total the customer saw is checked against the server's total (`409 prices_changed`), and the price is locked in at order time.
+- Payment is confirmed only after verifying it with YooKassa via the API (a forged webhook will not pass).
+- Admin login: bcrypt, JWT in an `HttpOnly` cookie, rate limiting by IP **and** by account,
+  identical response time for existing and non-existing logins, CSRF protection.
+- Secrets and data live outside the web root; service endpoints (cron) are token-protected.
+
+## Stack and architecture
+
+| Part | Technologies |
+|---|---|
+| Frontend | React 18, TypeScript, Vite, React Router; custom fonts (subset), lazy chunks, Lighthouse ~90 |
+| API (reference, local development) | Node.js, Express |
+| API (production) | PHP 8.3 — a port of the Node version for shared hosting without Node.js |
+| Data | JSON files with locking (orders, menu, price log) |
+| Integrations | iikoCloud API, YooKassa |
+| Deployment | custom scripts (server backup → deploy → verification) — in a private repository; GitHub Actions for the demo |
+
+An interesting solution: the client's hosting cannot run Node.js, so the production API was rewritten in PHP
+one-to-one — responses match the Node version byte for byte, which is verified by a scenario test
+(75 steps: admin panel, menu, photo upload, order, payment, permissions) — `apps/api-php/tests`.
+
+```
+apps/web      — site and admin panel (React + Vite)
+apps/api      — Node.js API (reference)
+apps/api-php  — production API in PHP 8.3
+scripts       — build (inline CSS)
+docs          — notes on iiko, the order flow, the PHP API
+```
+
+## Running locally
+```bash
+npm install
+cp apps/api/.env.example apps/api/.env   # iiko/YooKassa keys are optional — stubs work without them
+npm run dev:api    # http://localhost:3001
+npm run dev:web    # http://localhost:5173
+```
+
+---
+Author — Pavel ([@Drikkii](https://github.com/Drikkii)), frontend/full-stack developer.
+
+---
+
+## Русская версия (Russian version)
 
 # FIRE FOOD — сайт заказа еды с интеграцией iiko
 
