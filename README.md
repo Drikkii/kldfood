@@ -71,6 +71,8 @@ npm run dev:web    # http://localhost:5173
 ---
 Author — Pavel ([@Drikkii](https://github.com/Drikkii)), frontend/full-stack developer.
 
+Author: [Pavel (Drikkii)](https://github.com/Drikkii), full-stack JS/TS developer.
+
 ---
 
 ## Русская версия (Russian version)
